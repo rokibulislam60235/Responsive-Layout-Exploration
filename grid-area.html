@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Grid Layout</title>
+    <style>
+        .container>* {
+            border: gold 2px solid;
+            background-color: blanchedalmond;
+            padding: 30px;
+           }
+        header {
+            grid-area: header;
+        }
+        nav {
+            grid-area: navbar;
+        }
+        main {
+            grid-area: main;
+        }
+        .sidebar {
+            grid-area: sidebar;
+        }
+        .Ad {
+            grid-area: ads;
+        }
+        footer {
+            grid-area: footer;
+        }
+        .container {
+                 display: grid;
+                gap: 10px;
+                grid-template-areas:
+                "header header header header header"
+                "navbar main main main sidebar"
+                "navbar main main main ads"
+                "footer footer footer footer footer";
+        }
+
+        @media screen and (max-width: 576px) {
+            .container {
+            display: block;
+            
+        }
+        }
+
+    </style>
+</head>
+<body class="container ">
+    <header>
+        <h3>The Header</h3>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">nav1</a></li>
+            <li><a href="#">nav1</a></li>
+            <li><a href="#">nav1</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>The Main Article</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae delectus odio autem consequuntur incidunt. Nisi voluptatem perspiciatis delectus consectetur aut sit nam eaque ea fugit dolor nostrum hic quae, rerum nihil vel. Eum commodi cupiditate soluta deserunt placeat hic delectus.</p>
+
+    </main>
+    <aside class="sidebar">
+        <h2>The Aside Section</h2>
+    </aside>
+    <aside class="Ad">
+        <h2>The Advertise Section</h2>
+    </aside>
+    <footer>
+        <h4>The Footer Section</h4>
+    </footer>
+
+</body>
+</html>
